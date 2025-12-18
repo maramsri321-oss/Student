@@ -1,0 +1,28 @@
+h1{
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+form{
+    background-color: blue;
+    width: 10%;
+    color: bisque;
+    border: solid;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-content: center;
+}
+input{
+    color: black;
+}
+body{
+    background-color: aquamarine;
+}
+header{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    align-items: center;
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+}
